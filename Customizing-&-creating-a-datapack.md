@@ -4,7 +4,7 @@ If you wish to customize a datapack it's best to start with one of the premade b
 
 The main 2 files you'll want to edit are under `data/selling_bin/data_maps/item/selling_bin_currencies.json` and `data/selling_bin/data_maps/item/selling_bin_value.json` 
 
-## Examples
+## Currencies
 
 First let's add a few currencies to the `selling_bin_currencies.json`
 
@@ -21,8 +21,6 @@ First let's add a few currencies to the `selling_bin_currencies.json`
 
 The selling bin works through a value system. A value is calculated for the item, which can be converted into any of the currencies registered. In the example above selling a fish for 20 value will award you 0.2 emeralds, or 0.00066666666 of a netherrite ingot.
 
-Once a currency has been added we can now add sellable items under the `selling_bin_value.json` file.
-
 Currencies have an optional translation key to allow for the use of plural of words!
 
 The translation key used is the same as the normal translation key for the item or block, with `.plural` added at the end.
@@ -36,10 +34,11 @@ The mod comes with the following translation keys built-in to support the built-
 
 ![](https://github.com/user-attachments/assets/2b646ca0-7ec7-4af1-b029-656786c84c86)
 
-As you can see, the text which would usually be "Emerald" and "Block of Emerald" are instead translated to "emeralds" and "emerald blocks
+As you can see, the text which would usually be "Emerald" and "Block of Emerald" are instead translated to "Emeralds" and "Emerald Blocks".
 
+## Sellable Items
 
-
+Once a currency has been added we can now add sellable items under the `selling_bin_value.json` file.
 
 ```
 {
@@ -61,6 +60,9 @@ We can now `/reload` and check our selling in in-game using EMI
 ![](https://github.com/user-attachments/assets/b757d745-36cf-4cd4-a2d6-b0a8845bce0b)
 
 # Processors
+
+> [!NOTE] 
+> 🛑 You can add several processors! They are run in the order added which may be important for multiplicative processors
 
 Processors allow you to modify the value of an item based on that it's NBT (durability, enchantments, etc), and outside sources such as the player selling, world (weather, daytime, dimention etc).
 
@@ -94,9 +96,17 @@ A stone sword is now a sellable item which has it's sell value scaled based on t
 
 ## List of built-in processors
 
-``
+If you wish to inspect the inner workings of the processors you can check them out here:
+
+`selling_bin:durability_processor` : Scales the value of the item
+`selling_bin:food_processor` : Adds to the value the item's `nutrition + saturation * 2`
+`selling_bin:enchantments_processor` : Adds to the value based on the enchantments of the item.
 
 # Making Your Own Processor
+Making your own processor requires decent Java & Mod development knowledge. I will be happy to code the processor for you if it's for specific mod-compatibility (such as Quality Foods). Reach out to me on discord if there's a processor you'd like to see added!
 
+If that warning doesnt stop you, processors are registry based which extend from `AbstractProcessor`.
 
+You register one just like any other registry in Minecraft. The built-in examples can be found here. https://github.com/wdiscute/Selling-Bin/blob/main/src/main/java/com/wdiscute/sellingbin/processors/ModProcessors.java
 
+It goes without saying you'll need `wd's Selling Bin` as a dependency for your mod. You can use the Curseforge or Modrinth maven as usual. Documentation for that is in the respective website.
