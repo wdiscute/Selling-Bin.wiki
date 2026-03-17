@@ -96,11 +96,14 @@ A stone sword is now a sellable item which has it's sell value scaled based on t
 
 ## List of built-in processors
 
-If you wish to inspect the inner workings of the processors you can check them out here:
+If you wish to inspect the inner workings of the processors you can check them out here: https://github.com/wdiscute/Selling-Bin/tree/main/src/main/java/com/wdiscute/sellingbin/processors
 
 `selling_bin:durability_processor` : Scales the value of the item
+
 `selling_bin:food_processor` : Adds to the value the item's `nutrition + saturation * 2`
+
 `selling_bin:enchantments_processor` : Adds to the value based on the enchantments of the item.
+
 
 # Making Your Own Processor
 Making your own processor requires decent Java & Mod development knowledge. I will be happy to code the processor for you if it's for specific mod-compatibility (such as Quality Foods). Reach out to me on discord if there's a processor you'd like to see added!
