@@ -2,9 +2,7 @@
 
 If you wish to customize a datapack it's best to start with one of the premade built-in ones to guarantee you have the correct folder structure setup correctly.
 
-The main 2 files you'll want to edit are under `data/selling_bin/data_maps
-/item/selling_bin_currencies.json` and `data/selling_bin/data_maps
-/item/selling_bin_value.json` 
+The main 2 files you'll want to edit are under `data/selling_bin/data_maps/item/selling_bin_currencies.json` and `data/selling_bin/data_maps/item/selling_bin_value.json` 
 
 ## Examples
 
