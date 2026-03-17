@@ -98,12 +98,90 @@ A stone sword is now a sellable item which has it's sell value scaled based on t
 
 If you wish to inspect the inner workings of the processors you can check them out here: https://github.com/wdiscute/Selling-Bin/tree/main/src/main/java/com/wdiscute/sellingbin/processors
 
-`selling_bin:durability_processor` : Scales the value of the item based on the remaining durability
+### Durability Processor
 
-`selling_bin:food_processor` : Adds to the value the item's `nutrition + saturation * 2`
+Scales the value of the item based on the remaining durability
 
-`selling_bin:enchantments_processor` : Adds to the value based on the enchantments of the item.
+```
+{
+  "values": {
+    "minecraft:stone_axe": {
+      "base_value": 200,
+      "processors": [
+        {
+          "type": "selling_bin:durability_processor"
+        }
+      ]
+    }
+  }
+}
+```
 
+### Food Value Processor
+
+Adds to the value the item's `nutrition + saturation * 2`. Useful for tags such as c#foods, so you customizing every single value manually is not needed.
+```
+{
+  "values": {
+    "minecraft:apple": {
+      "base_value": 10,
+      "processors": [
+        {
+          "type": "selling_bin:food_processor"
+        }
+      ]
+    }
+  }
+}
+```
+
+
+### Enchantments Processor
+
+Adds to the value based on the enchantments of the item. Works for both enchanted books and enchanted items.
+```
+{
+  "values": {
+    "minecraft:enchanted_book": {
+      "base_value": 50,
+      "processors": [
+        {
+          "type": "selling_bin:enchantments_processor",
+          "enchantments": {
+            "minecraft:aqua_affinity": 40,
+            "minecraft:bane_of_arthropods": 20
+          }
+        }
+      ]
+    }
+  }
+}
+```
+
+
+### Quality Food Compatiblity Processor
+
+Adds to the value based on the enchantments of the item.
+
+```
+{
+  "values": {
+    "minecraft:carrot": {
+      "base_value": 10,
+      "processors": [
+        {
+          "type": "selling_bin:quality_foods_processor",
+          "quality_type": {
+            "quality_food:diamond": 2.0,
+            "quality_food:gold": 1.5,
+            "quality_food:iron": 1.25
+          }
+        }
+      ]
+    }
+  }
+}
+```
 
 # Making Your Own Processor
 Making your own processor requires decent Java & Mod development knowledge. I will be happy to code the processor for you if it's for specific mod-compatibility (such as Quality Foods). Reach out to me on discord if there's a processor you'd like to see added!
