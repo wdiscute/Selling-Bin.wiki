@@ -19,7 +19,7 @@ First let's add a few currencies to the `selling_bin_currencies.json`
 }
 ```
 
-The selling bin works through a value system. A value is calculated for the item, which can be converted into any of the currencies registered. In the example above selling a fish for 20 value will award you 0.2 emeralds, or 0.00066666666 of a netherrite ingot.
+The selling bin works through a value system. A value is calculated for the item, which can be converted into any of the currencies registered. In the example above selling a fish for 20 value will award you 0.2 emeralds, or 0.00066666666 of a netherite ingot.
 
 Currencies have an optional translation key to allow for the use of plural of words!
 
