@@ -53,7 +53,7 @@ Once a currency has been added we can now add sellable items under the `selling_
 
 In the above example we add the item `minecraft:cake` as a sellable item with a base value of 200.
 
-We can now `/reload` and check our selling in in-game using EMI
+We can now `/reload` and check our selling bin in in-game using EMI
 
 ![](https://github.com/user-attachments/assets/d0eba769-d505-4e11-aa97-d963e8b1f521)
 
