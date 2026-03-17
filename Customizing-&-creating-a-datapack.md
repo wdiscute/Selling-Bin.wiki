@@ -98,7 +98,7 @@ A stone sword is now a sellable item which has it's sell value scaled based on t
 
 If you wish to inspect the inner workings of the processors you can check them out here: https://github.com/wdiscute/Selling-Bin/tree/main/src/main/java/com/wdiscute/sellingbin/processors
 
-`selling_bin:durability_processor` : Scales the value of the item
+`selling_bin:durability_processor` : Scales the value of the item based on the remaining durability
 
 `selling_bin:food_processor` : Adds to the value the item's `nutrition + saturation * 2`
 
