@@ -161,7 +161,7 @@ Adds to the value based on the enchantments of the item. Works for both enchante
 
 ### Quality Food Compatiblity Processor
 
-Adds to the value based on the enchantments of the item.
+Adds the value based on the quality of the item (1.25 means it adds 25% of the base value to the value). This processor only works if the [Quality Food](https://www.curseforge.com/minecraft/mc-mods/quality-food) mod is installed
 
 ```
 {
