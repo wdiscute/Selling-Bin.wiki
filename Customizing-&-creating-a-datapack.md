@@ -161,7 +161,7 @@ Adds to the value based on the enchantments of the item. Works for both enchante
 
 ### Quality Food Compatiblity Processor
 
-Adds the value based on the quality of the item (1.25 means it adds 25% of the base value to the value). This processor only works if the [Quality Food](https://www.curseforge.com/minecraft/mc-mods/quality-food) mod is installed
+Adds to the value based on the quality of the item (1.25 means it adds 25% of the base value to the value). This processor only works if the [Quality Food](https://www.curseforge.com/minecraft/mc-mods/quality-food) mod is installed
 
 ```
 {
@@ -175,6 +175,67 @@ Adds the value based on the quality of the item (1.25 means it adds 25% of the b
             "quality_food:diamond": 2.0,
             "quality_food:gold": 1.5,
             "quality_food:iron": 1.25
+          }
+        }
+      ]
+    }
+  }
+}
+```
+
+### Wine Age Processor
+
+Adds to the value based on the age of the wine (1.25 means it adds 25% of the base value to the value). This processor only works if the [[Let's Do] Vinery](https://www.curseforge.com/minecraft/mc-mods/lets-do-vinery) mod is installed
+
+```
+{
+  "values": {
+    "#vinery:red_wine": {
+      "base_value": 200,
+      "processors": [
+        {
+          "type": "selling_bin:wine_age_processor",
+          "age_multipliers": {
+            "1": 1.5,
+            "2": 3.0,
+            "3": 5.0
+          }
+        }
+      ]
+    },
+    "#vinery:white_wine": {
+      "base_value": 200,
+      "processors": [
+        {
+          "type": "selling_bin:wine_age_processor",
+          "age_multipliers": {
+            "1": 1.5,
+            "2": 3.0,
+            "3": 5.0
+          }
+        }
+      ]
+    }
+  }
+}
+```
+
+### Beer Quality Processor
+
+Adds to the value based on the quality of the beer (1.25 means it adds 25% of the base value to the value). This processor only works if the [[Let's Do] Brewery](https://www.curseforge.com/minecraft/mc-mods/lets-do-brewery) mod is installed
+
+```
+{
+  "values": {
+    "#brewery:beer": {
+      "base_value": 200,
+      "processors": [
+        {
+          "type": "selling_bin:beer_quality_processor",
+          "quality_multipliers": {
+            "1": 1.5,
+            "2": 3.0,
+            "3": 5.0
           }
         }
       ]
