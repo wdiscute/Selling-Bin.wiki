@@ -119,7 +119,7 @@ Scales the value of the item based on the remaining durability
 
 ### Food Value Processor
 
-Adds to the value the item's `nutrition + saturation * 2`. Useful for tags such as c#foods, so you customizing every single value manually is not needed.
+Adds to the value the item's `nutrition + saturation * 2`. Useful for tags such as c#foods, so customizing every single value manually is not needed.
 ```
 {
   "values": {
