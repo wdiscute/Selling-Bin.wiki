@@ -1,6 +1,6 @@
 # The basics
 
-If you wish to customize a datapack it's best to start with one of the premade built-in ones to guarantee you have the correct folder structure setup correctly.
+If you wish to customize a datapack it's best to start with one of the premade built-in ones to guarantee you have the correct folder structure setup correctly. I recommend you first copy across a built-in one to make sure it works before you start changing the files. The built-in datapacks can be found here, alongside a ZIP for easy of use https://github.com/wdiscute/Selling-Bin/tree/main/src/main/resources/built_in_datapacks
 
 The main 2 files you'll want to edit are under `data/selling_bin/data_maps/item/selling_bin_currencies.json` and `data/selling_bin/data_maps/item/selling_bin_value.json` 
 
