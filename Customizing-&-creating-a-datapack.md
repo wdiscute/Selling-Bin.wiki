@@ -4,6 +4,12 @@ If you wish to customize a datapack it's best to start with one of the premade b
 
 The main 2 files you'll want to edit are under `data/selling_bin/data_maps/item/selling_bin_currencies.json` and `data/selling_bin/data_maps/item/selling_bin_value.json` 
 
+# Video Tutorial
+
+I've published a quick video tutorial that goes over how to enable the built-in datapacks and how to make your own.
+
+[![Youtube Tutorial](https://img.youtube.com/vi/WIstGPUS-P4/0.jpg)](https://www.youtube.com/watch?v=WIstGPUS-P4)
+
 ## Currencies
 
 First let's add a few currencies to the `selling_bin_currencies.json`
