@@ -1,7 +1,1 @@
-# This wiki has moved
-
-The Selling Bin wiki now lives on my website:
-
-## ➡️ [https://cloudywd.dev/mods/wds-selling-bin/](https://cloudywd.dev/mods/wds-selling-bin/)
-
-This GitHub wiki is no longer maintained.
+Selling Bin's wiki can be found at [https://cloudywd.dev/mods/wds-selling-bin/](https://cloudywd.dev/mods/wds-selling-bin/)
